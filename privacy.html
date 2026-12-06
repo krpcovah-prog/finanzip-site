@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FinanZip: Private offline-AI aided finances manager</title>
+  <style>
+    :root { color-scheme: dark light; }
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+      line-height: 1.65;
+      color: #1c1b1f;
+      background: #f8f7fb;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6e1e5; background: #1c1b1f; }
+      .card { background: #26242c; border-color: rgba(208, 188, 255, 0.2); }
+      code { background: rgba(255,255,255,0.08); }
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid rgba(28, 27, 31, 0.12);
+      border-radius: 16px;
+      padding: 28px 32px;
+    }
+    h1 { margin-top: 0; font-size: 26px; }
+    h2 { margin-top: 24px; font-size: 18px; }
+    code {
+      background: rgba(28, 27, 31, 0.07);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.92em;
+    }
+    .badge {
+      display: inline-block;
+      background: #f5c242;
+      color: #261b06;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">100% Offline &amp; Local-First</span>
+    <h1>Privacy Policy — FinanZip</h1>
+    <p><strong>App Name:</strong> FinanZip: Private offline-AI aided finances manager<br/>
+    <strong>Effective Date:</strong> 2026</p>
+
+    <p><strong>FinanZip</strong> is a 100% local-first personal finance application. Your financial privacy is our core architectural guarantee.</p>
+
+    <h2>1. Local Data Storage</h2>
+    <ul>
+      <li>All expenses, incomes, savings goals, calendar reminders, categories, exchange rate overrides, AI chat history, and temporary AI checkpoints are stored <strong>exclusively on your local device</strong> in JSON files inside your chosen data folder (<code>%APPDATA%\FinanZip</code> by default on Windows).</li>
+      <li>We do <strong>not</strong> operate user accounts, cloud databases, analytics, crash telemetry, or advertising SDKs.</li>
+    </ul>
+
+    <h2>2. Local Offline AI &amp; Offline OCR</h2>
+    <ul>
+      <li>All AI chat analysis, document extraction, and backup synchronization run strictly against your <strong>local Ollama server</strong> (<code>http://localhost:11434</code>, or an explicitly opted-in private home LAN address). Public internet AI endpoints are blocked by default to prevent accidental data leakage.</li>
+      <li>PDF and image OCR (<code>pdfjs-dist</code>, <code>sharp</code>, <code>tesseract.js</code>) runs 100% offline on your machine.</li>
+    </ul>
+
+    <h2>3. Optional Network Access</h2>
+    <p>The only external network request made by the application is an optional lookup to <code>https://open.er-api.com/v6/latest/CZK</code> to refresh public currency exchange rates, plus optional user-clicked download links to <code>https://ollama.com/download</code>. No personal financial data, amounts, notes, or identifiers are ever transmitted.</p>
+
+    <h2>4. Your Control &amp; Backups</h2>
+    <p>You may export, back up, move, or permanently delete your local finance JSON files at any time.</p>
+
+    <h2>5. Contact &amp; Support</h2>
+    <p>For privacy questions or support, please contact the publisher via the support link listed on the Microsoft Store product page.</p>
+  </div>
+</body>
+</html>
